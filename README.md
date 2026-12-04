@@ -42,7 +42,6 @@ Für diese drei Funktionen kannst du festlegen, dass die zuletzt gewählte Einst
 ## Geplant
 
 - Das Bootlogo und die 3D-Dateien austauschen.
-- Verschiedene Skins für den Performancemonitor auswählen.
 
 ## Bekannte Fehler der Beta
 
