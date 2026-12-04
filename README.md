@@ -48,7 +48,6 @@ Für diese drei Funktionen kannst du festlegen, dass die zuletzt gewählte Einst
 
 - Bei Android Auto kann über dem gespiegelten Bild im Digital Cockpit (AID) ein freier Bereich bleiben. Bei CarPlay kann die untere Leiste im Tacho einen Teil des Bildes verdecken.
 - Wenn die Einparkhilfe (PDC) oder die Rückfahrkamera aktiv ist, wird die Spiegelung von CarPlay und Android Auto im Tacho ausgeblendet.
-- Bei kabellosem CarPlay wurde im Fahrzeug eine kurze WLAN-Unterbrechung beobachtet. Die Ursache wird noch untersucht.
 
 ## Installation per USB
 
