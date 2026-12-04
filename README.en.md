@@ -2,7 +2,7 @@
 
 [Deutsch](README.md)
 
-**Beta for the LG infotainment unit (MOI3).** Tested on VW units running software versions **1985 and 1990**. 
+Tested on MOI3 LG infotainment systems with software versions **1985–1990** for a Golf 8.
 
 These enhancements let you add a Sport tile with live vehicle data to the home screen or display CarPlay or Android Auto where the VW map normally appears in the instrument cluster. You’ll find the options under **Setup → Advanced settings**.
 
