@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-**Beta für das LG-Infotainment (MOI3).** Getestet auf VW-Geräten mit den Softwareständen **1985 und 1990**.
+Getestet auf VW-Geräten mit den Softwareständen **1985 und 1990**.
 
 Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kachel anzeigen lassen oder die VW-Karte im Tacho durch das Bild von CarPlay oder Android Auto ersetzen. Die Einstellungen findest du unter **Setup → Erweiterte Einstellungen**.
 
