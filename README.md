@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-Getestet auf VW-Geräten mit den Softwareständen **1985 und 1990**.
+Getestet auf MOI3 LG Infotainmentsystemen mit den Softwareständen **1985-1990** für einen Golf 8.
 
 Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kachel anzeigen lassen oder die VW-Karte im Tacho durch das Bild von CarPlay oder Android Auto ersetzen. Die Einstellungen findest du unter **Setup → Erweiterte Einstellungen**.
 
