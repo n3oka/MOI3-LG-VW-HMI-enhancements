@@ -42,7 +42,6 @@ You can have the car remember your last selection for each of these features the
 ## Planned features
 
 - Replace the boot logo and 3D files.
-- Choose different skins for the performance monitor.
 
 ## Known issues in the beta
 
