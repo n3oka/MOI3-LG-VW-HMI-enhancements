@@ -66,4 +66,4 @@ Den bei der Installation erstellten Ordner `Backup` ins Hauptverzeichnis des Too
 Aktiviere im Logging **alle Punkte** und wiederhole den Vorgang, bei dem der Fehler aufgetreten ist. Kopiere das Log auf den USB-Stick und schicke es mit einer kurzen Fehlerbeschreibung an **n3oka@gmx.de**.
 
 *Aus der „Codierliste Golf 8“ von n3oka, Abschnitt 13.6 (30. November 2026). Die Codierliste ist für die nichtkommerzielle Nutzung bestimmt.*
-Codierliste: https://drive.google.com/file/d/1vhBTx2-Em56PfCfmnEX4eaNtcSbIC1qR/view
+Codierliste Golf 8: https://drive.google.com/file/d/1vhBTx2-Em56PfCfmnEX4eaNtcSbIC1qR/view
