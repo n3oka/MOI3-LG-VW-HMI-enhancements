@@ -47,6 +47,7 @@ You can have the car remember your last selection for each of these features the
 
 - Android Auto can leave a gap above the mirrored image in the Digital Cockpit (AID). With CarPlay, the bar at the bottom of the cluster can cover part of the image.
 - The cluster hides the CarPlay or Android Auto mirror while the parking sensors (PDC) or reversing camera are active.
+- Its not working with the NAR-Version!
 
 ## USB installation
 
