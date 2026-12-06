@@ -66,3 +66,4 @@ Place the `Backup` folder created during installation in the root of the toolbox
 Enable **all logging options**, then repeat the steps that triggered the problem. Copy the log to the USB stick and send it to **n3oka@gmx.de** with a short description of what happened.
 
 *Based on section 13.6 of the “Codierliste Golf 8” by n3oka (30 November 2026). The coding guide is for non-commercial use.*
+Coding list Golf 8: https://drive.google.com/file/d/1Ybj7CvYJjE81WpjKkBgFsONvx6q1fgpP/view
