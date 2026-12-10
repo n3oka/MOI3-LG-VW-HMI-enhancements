@@ -13,7 +13,7 @@ Falls die Unit nach einem Fehler nicht mehr startet und in einer Bootschleife fe
 ## Installation:
 
 1. Den Inhalt der ZIP-Datei auf einen Formatierten USB-Stick mit FAT32 oder NTFS-Dateisystem kopieren
-2. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen
+2. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen -> Aktualisierung starten
 3. USB-Stick einstecken in Slot 1
 4. Im REM auf folgendes klicken Start Update -> USB 1 -> Start Update -> Start Update
 5. Die Toolbox sollte starten mit einem Hinweis. Start drücken. Das Programm läuft selbstständig durch. Es wird ebenfalls ein **Backup** auf dem USB-Stick angelegt, dieses **nicht** löschen und **sichern**
@@ -23,7 +23,7 @@ Falls die Unit nach einem Fehler nicht mehr startet und in einer Bootschleife fe
 
 1. Den Inhalt der ZIP-Datei auf den USB-Stick mit dem Backup kopieren
 2. USB-Stick einstecken in Slot 1
-3. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen
+3. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen -> Aktualisierung starten
 4. Die Toolbox sollte direkt starten. Manchmal kommt es vor, dass erst das REM bootet und dort nur "Resume" zur Auswahl steht. Dann Punkt "3." Widerholen.
 5. Das Infotainment startet nach erfolgreichen durchlauf selbstständig neu
 
