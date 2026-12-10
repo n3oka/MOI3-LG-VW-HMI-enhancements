@@ -2,11 +2,11 @@
 
 [English](README.en.md)
 
-${\color{red}\textsf{Es funktioniert derzeit nicht mit der NAR-Version!}}$
+${\color{red}\textbf{Es funktioniert derzeit nicht mit der NAR-Version!}}$
 
 Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Software 1985, 1989 und 1990 (Golf 8)
 
-${\color{red}\textsf{Die Installation erfolgt auf eigene Gefahr!}}$
+${\color{red}\textbf{Die Installation erfolgt auf eigene Gefahr!}}$
 
 Falls die Unit nach einem Fehler nicht mehr startet und in einer Bootschleife festhängt, kann sie wiederhergestellt werden. Ein Ausbau ist dafür erforderlich.
 
@@ -33,7 +33,7 @@ Den bei der Installation erstellten Ordner `Backup` ins Hauptverzeichnis des Too
 
 ## Recovery:
 
-**kommt bald**
+${\color{green}\textbf{kommt bald*!}}$
 
 ## Infos:
 
