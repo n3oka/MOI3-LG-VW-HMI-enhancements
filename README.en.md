@@ -84,8 +84,6 @@ You can have the car remember your last selection for each of these features the
 
 ## Known issues in the beta
 
-- With Android Auto, a free area can remain above the mirrored image in the Digital Cockpit (AID). With CarPlay, the bottom bar in the speedometer can obscure part of the image.
-- When the parking aid (PDC) or the rear view camera is active, the mirroring of CarPlay and Android Auto in the speedometer is hidden.
 - Color settings for some skins do not yet work correctly
 - Some entries in the value catalog are not yet evaluated correctly
 - Its not working with the NAR-Version!
