@@ -33,7 +33,7 @@ Place the `Backup` folder created during installation in the root of the toolbox
 
 ## Recovery: 
 
-${\color{red}\textbf{coming soon}}$
+${\color{green}\textbf{coming soon}}$
 
 ## Info:
 
