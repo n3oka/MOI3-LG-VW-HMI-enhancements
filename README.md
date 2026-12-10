@@ -6,7 +6,8 @@ Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Softwar
 
 **Die Installation erfolgt auf eigene Gefahr.** Falls die Unit nach einem Fehler nicht mehr startet, kann für die Wiederherstellung ein Ausbau erforderlich sein.
 
-**Installation:**
+## Installation:
+
 1. Den Inhalt der ZIP-Datei auf einen Formatierten USB-Stick mit FAT32 oder NTFS-Dateisystem kopieren
 2. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen
 3. USB-Stick einstecken in Slot 1
@@ -14,7 +15,8 @@ Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Softwar
 5. Die Toolbox sollte starten mit einem Hinweis. Start drücken. Das Programm läuft selbstständig durch. Es wird ebenfalls ein **Backup** auf dem USB-Stick angelegt, dieses **nicht** löschen und **sichern**
 6. Das Infotainment startet nach erfolgreichen durchlauf selbstständig neu
 
-**Update:**
+## Update:
+
 1. Den Inhalt der ZIP-Datei auf den USB-Stick mit dem Backup kopieren
 2. USB-Stick einstecken in Slot 1
 3. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen
