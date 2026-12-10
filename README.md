@@ -15,7 +15,7 @@ Falls die Unit nach einem Fehler nicht mehr startet und in einer Bootschleife fe
 1. Den Inhalt der ZIP-Datei auf einen Formatierten USB-Stick mit FAT32 oder NTFS-Dateisystem kopieren
 2. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen -> Aktualisierung starten
 3. USB-Stick einstecken in Slot 1 oder 2
-4. Im REM auf folgendes klicken Start Update -> USB 1 -> Start Update -> Start Update
+4. Im REM auf folgendes klicken Start Update -> USB x -> Start Update -> Start Update
 5. Die Toolbox sollte starten mit einem Hinweis. Start drücken. Das Programm läuft selbstständig durch. Es wird ebenfalls ein **Backup** auf dem USB-Stick angelegt, dieses **nicht** löschen und **sichern**
 6. Das Infotainment startet nach erfolgreichen durchlauf selbstständig neu
 
