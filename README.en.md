@@ -15,7 +15,7 @@ If the unit fails to start after an error and becomes stuck in a boot loop, it c
 1. Copy the contents of the ZIP file onto a USB flash drive formatted with a FAT32 or NTFS file system.
 2. In the infotainment system, press and hold the "Home" button for a few seconds, then navigate to "Software Update/Versions." -> "Start update"
 3. Insert the USB flash drive into slot 1 or 2
-4. In the REM (Recovery/Engineering Menu), select the following: "Start Update" -> "USB 1" -> "Start Update" -> "Start Update."
+4. In the REM (Recovery/Engineering Menu), select the following: "Start Update" -> "USB x" -> "Start Update" -> "Start Update."
 5. The toolbox should launch and display a prompt; press "Start." The program will run automatically. A **backup** will also be created on the USB flash drive—do **not** delete it; please **save/keep** it.
 6. Once the process is complete, the infotainment system will restart automatically.
 
