@@ -2,7 +2,32 @@
 
 [Deutsch](README.md)
 
+**Its not working with the NAR-Version!**
+
 Only for VW 5H0 035 816 x and 5H0 035 820 x infotainment systems with software versions 1985, 1989, and 1990 (Golf 8)
+
+**Installation is at your own risk.** If the unit fails to start following an error, it may need to be removed from the vehicle to restore it.
+
+## Installation:
+
+1. Copy the contents of the ZIP file onto a USB flash drive formatted with a FAT32 or NTFS file system.
+2. In the infotainment system, press and hold the "Home" button for a few seconds, then navigate to "Software Update/Versions."
+3. Insert the USB flash drive into slot 1.
+4. In the REM (Recovery/Engineering Menu), select the following: "Start Update" -> "USB 1" -> "Start Update" -> "Start Update."
+5. The toolbox should launch and display a prompt; press "Start." The program will run automatically. A **backup** will also be created on the USB flash drive—do **not** delete it; please **save/keep** it.
+6. Once the process is complete, the infotainment system will restart automatically.
+
+## **Update:
+
+1. Copy the contents of the ZIP file onto the USB flash drive that contains the backup.
+2. Insert the USB flash drive into slot 1.
+3. In the infotainment system, press and hold the "Home" button for a few seconds, then navigate to "Software Update/Versions."
+4. The toolbox should launch immediately. Occasionally, the REM may boot up showing only the "Resume" option; if this happens, repeat step 3.
+5. Once the process is complete, the infotainment system will restart automatically.
+
+## Restore the original files
+
+Place the `Backup` folder created during installation in the root of the toolbox USB stick. Open the toolbox from the service menu as you did during installation and select **Restore**. The toolbox restores the original files and restarts the unit.
 
 These enhancements let you add a Sport tile with live vehicle data to the home screen or display CarPlay or Android Auto where the VW map normally appears in the instrument cluster. You’ll find the options under **Setup → Advanced settings**.
 
@@ -45,22 +70,11 @@ You can have the car remember your last selection for each of these features the
 
 ## Known issues in the beta
 
-- Android Auto can leave a gap above the mirrored image in the Digital Cockpit (AID). With CarPlay, the bar at the bottom of the cluster can cover part of the image.
-- The cluster hides the CarPlay or Android Auto mirror while the parking sensors (PDC) or reversing camera are active.
+- With Android Auto, a free area can remain above the mirrored image in the Digital Cockpit (AID). With CarPlay, the bottom bar in the speedometer can obscure part of the image.
+- When the parking aid (PDC) or the rear view camera is active, the mirroring of CarPlay and Android Auto in the speedometer is hidden.
+- Color settings for some skins do not yet work correctly
+- Some entries in the value catalog are not yet evaluated correctly
 - Its not working with the NAR-Version!
-
-## USB installation
-
-**Install at your own risk.** If the unit fails to start after an error, you may need to remove it from the car for recovery.
-
-1. Format a USB stick of **at least 32 GB** as **exFAT or NTFS**. Once the package is available, download it and extract it to the root of the stick. The root should contain `Data`, `Meta`, `scripts` and `fix_hw_partnumber.sh`.
-2. Plug the stick into the car. Press and hold the **Menu button for about three seconds**, then select the software update from USB in the service menu.
-3. Select **Start** in the toolbox. It backs up the original files to the `Backup` folder on the stick, then installs the enhancements. This can take up to **12 minutes**. The unit restarts automatically.
-4. **Copy the `Backup` folder to your PC and keep it.** You will need the backup from your own unit to restore the original files.
-
-## Restore the original files
-
-Place the `Backup` folder created during installation in the root of the toolbox USB stick. Open the toolbox from the service menu as you did during installation and select **Restore**. The toolbox restores the original files and restarts the unit.
 
 ## Report a problem
 
