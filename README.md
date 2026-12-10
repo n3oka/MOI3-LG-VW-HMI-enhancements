@@ -4,6 +4,27 @@
 
 Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Software 1985, 1989 und 1990 (Golf 8)
 
+**Die Installation erfolgt auf eigene Gefahr.** Falls die Unit nach einem Fehler nicht mehr startet, kann für die Wiederherstellung ein Ausbau erforderlich sein.
+
+**Installation:**
+1. Den Inhalt der ZIP-Datei auf einen Formatierten USB-Stick mit FAT32 oder NTFS-Dateisystem kopieren
+2. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen
+3. USB-Stick einstecken in Slot 1
+4. Im REM auf folgendes klicken Start Update -> USB 1 -> Start Update -> Start Update
+5. Die Toolbox sollte starten mit einem Hinweis. Start drücken. Das Programm läuft selbstständig durch. Es wird ebenfalls ein **Backup** auf dem USB-Stick angelegt, dieses **nicht** löschen und **sichern**
+6. Das Infotainment startet nach erfolgreichen durchlauf selbstständig neu
+
+**Update:**
+1. Den Inhalt der ZIP-Datei auf den USB-Stick mit dem Backup kopieren
+2. USB-Stick einstecken in Slot 1
+3. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen
+4. Die Toolbox sollte direkt starten. Manchmal kommt es vor, dass erst das REM bootet und dort nur "Resume" zur Auswahl steht. Dann Punkt "3." Widerholen.
+5. Das Infotainment startet nach erfolgreichen durchlauf selbstständig neu
+
+ ## Werkszustand wiederherstellen
+
+Den bei der Installation erstellten Ordner `Backup` ins Hauptverzeichnis des Toolbox-Sticks legen. Die Toolbox wie bei der Installation über das Servicemenü starten und diesmal **Restore** wählen. Die Toolbox spielt die Originaldateien zurück und startet die Unit neu.
+
 Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kachel anzeigen lassen oder die VW-Karte im Tacho durch das Bild von CarPlay oder Android Auto ersetzen. Die Einstellungen findest du unter **Setup → Erweiterte Einstellungen**.
 
 ## Startbildschirm und Anzeigen
@@ -47,19 +68,8 @@ Für diese drei Funktionen kannst du festlegen, dass die zuletzt gewählte Einst
 
 - Bei Android Auto kann über dem gespiegelten Bild im Digital Cockpit (AID) ein freier Bereich bleiben. Bei CarPlay kann die untere Leiste im Tacho einen Teil des Bildes verdecken.
 - Wenn die Einparkhilfe (PDC) oder die Rückfahrkamera aktiv ist, wird die Spiegelung von CarPlay und Android Auto im Tacho ausgeblendet.
-
-## Installation per USB
-
-**Die Installation erfolgt auf eigene Gefahr.** Falls die Unit nach einem Fehler nicht mehr startet, kann für die Wiederherstellung ein Ausbau erforderlich sein.
-
-1. Einen USB-Stick mit **mindestens 32 GB** als **exFAT oder NTFS** formatieren. Sobald das Paket verfügbar ist, die Datei herunterladen und direkt ins Hauptverzeichnis des Sticks entpacken. Dort müssen `Data`, `Meta`, `scripts` und `fix_hw_partnumber.sh` liegen.
-2. Den Stick im Fahrzeug einstecken und die **Menütaste etwa drei Sekunden** gedrückt halten. Im Servicemenü das Softwareupdate vom USB-Stick auswählen.
-3. In der Toolbox **Start** wählen. Die Toolbox legt zuerst eine Sicherung der Originaldateien im Ordner `Backup` auf dem Stick an. Anschließend installiert sie die Erweiterungen. Das kann bis zu **zwölf Minuten** dauern. Danach startet die Unit automatisch neu.
-4. **Den Ordner `Backup` auf dem PC sichern und aufbewahren.** Du brauchst die Sicherung deiner eigenen Unit, um den Werkszustand wiederherzustellen.
-
-## Werkszustand wiederherstellen
-
-Den bei der Installation erstellten Ordner `Backup` ins Hauptverzeichnis des Toolbox-Sticks legen. Die Toolbox wie bei der Installation über das Servicemenü starten und diesmal **Restore** wählen. Die Toolbox spielt die Originaldateien zurück und startet die Unit neu.
+- Farbeinstellungen für manche Skins funktionieren noch nicht korrekt
+- Manche Einträge des Wertekatalogs werden noch nicht korrekt ausgewertet
 
 ## Fehler melden
 
