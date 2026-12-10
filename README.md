@@ -8,7 +8,7 @@ Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Softwar
 
 ${\color{red}\textsf{Die Installation erfolgt auf eigene Gefahr!}}$
 
-Falls die Unit nach einem Fehler nicht mehr startet und sich in einer Bootschleife festhängt, kann sie wiederhergestellt werden. Ein Ausbau ist dafür erforderlich.
+Falls die Unit nach einem Fehler nicht mehr startet und in einer Bootschleife festhängt, kann sie wiederhergestellt werden. Ein Ausbau ist dafür erforderlich.
 
 ## Installation:
 
