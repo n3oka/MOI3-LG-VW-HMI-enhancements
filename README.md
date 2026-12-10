@@ -3,7 +3,6 @@
 [English](README.en.md)
 
 ${\color{red}\textsf{Es funktioniert derzeit nicht mit der NAR-Version!}}$
-**Es funktioniert derzeit nicht mit der NAR-Version!**
 
 Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Software 1985, 1989 und 1990 (Golf 8)
 
