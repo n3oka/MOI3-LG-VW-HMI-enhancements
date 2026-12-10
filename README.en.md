@@ -24,7 +24,7 @@ If the unit fails to start after an error and becomes stuck in a boot loop, it c
 1. Copy the contents of the ZIP file onto the USB flash drive that contains the backup.
 2. Insert the USB flash drive into slot 1 or 2
 3. In the infotainment system, press and hold the "Home" button for a few seconds, then navigate to "Software Update/Versions." -> "Start update"
-4. The toolbox should launch immediately. Occasionally, the REM may boot up showing only the "Resume" option; if this happens, repeat step 3.
+4. The toolbox should launch immediately  -> "Update". Occasionally, the REM may boot up showing only the "Resume" option; if this happens, repeat step 3.
 5. Once the process is complete, the infotainment system will restart automatically.
 
 ## Restore the original files
