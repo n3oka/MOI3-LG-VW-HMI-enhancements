@@ -13,7 +13,7 @@ If the unit fails to start after an error and becomes stuck in a boot loop, it c
 ## Installation:
 
 1. Copy the contents of the ZIP file onto a USB flash drive formatted with a FAT32 or NTFS file system.
-2. In the infotainment system, press and hold the "Home" button for a few seconds, then navigate to "Software Update/Versions."
+2. In the infotainment system, press and hold the "Home" button for a few seconds, then navigate to "Software Update/Versions." -> "Start update"
 3. Insert the USB flash drive into slot 1.
 4. In the REM (Recovery/Engineering Menu), select the following: "Start Update" -> "USB 1" -> "Start Update" -> "Start Update."
 5. The toolbox should launch and display a prompt; press "Start." The program will run automatically. A **backup** will also be created on the USB flash drive—do **not** delete it; please **save/keep** it.
@@ -23,7 +23,7 @@ If the unit fails to start after an error and becomes stuck in a boot loop, it c
 
 1. Copy the contents of the ZIP file onto the USB flash drive that contains the backup.
 2. Insert the USB flash drive into slot 1.
-3. In the infotainment system, press and hold the "Home" button for a few seconds, then navigate to "Software Update/Versions."
+3. In the infotainment system, press and hold the "Home" button for a few seconds, then navigate to "Software Update/Versions." -> "Start update"
 4. The toolbox should launch immediately. Occasionally, the REM may boot up showing only the "Resume" option; if this happens, repeat step 3.
 5. Once the process is complete, the infotainment system will restart automatically.
 
