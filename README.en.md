@@ -2,7 +2,7 @@
 
 [Deutsch](README.md)
 
-Tested on MOI3 LG infotainment systems with software versions **1985–1990** for a Golf 8.
+Only for VW 5H0 035 816 x and 5H0 035 820 x infotainment systems with software versions 1985, 1989, and 1990 (Golf 8)
 
 These enhancements let you add a Sport tile with live vehicle data to the home screen or display CarPlay or Android Auto where the VW map normally appears in the instrument cluster. You’ll find the options under **Setup → Advanced settings**.
 
