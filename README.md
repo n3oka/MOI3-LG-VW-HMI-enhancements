@@ -24,7 +24,7 @@ Falls die Unit nach einem Fehler nicht mehr startet und in einer Bootschleife fe
 1. Den Inhalt der ZIP-Datei auf den USB-Stick mit dem Backup kopieren
 2. USB-Stick einstecken in Slot 1 oder 2
 3. Im Infotainmentsystem den "Home-Button" für paar Sekunden gedrückt halten -> Software-Aktualisierung/Versionen -> Aktualisierung starten
-4. Die Toolbox sollte direkt starten. Manchmal kommt es vor, dass erst das REM bootet und dort nur "Resume" zur Auswahl steht. Dann Punkt "3." Widerholen.
+4. Die Toolbox sollte direkt starten -> "Update". Manchmal kommt es vor, dass erst das REM bootet und dort nur "Resume" zur Auswahl steht. Dann Punkt "3." Widerholen.
 5. Das Infotainment startet nach erfolgreichen durchlauf selbstständig neu
 
  ## Werkszustand wiederherstellen
