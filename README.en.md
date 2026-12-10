@@ -17,7 +17,7 @@ Only for VW 5H0 035 816 x and 5H0 035 820 x infotainment systems with software v
 5. The toolbox should launch and display a prompt; press "Start." The program will run automatically. A **backup** will also be created on the USB flash drive—do **not** delete it; please **save/keep** it.
 6. Once the process is complete, the infotainment system will restart automatically.
 
-## **Update:
+## Update:
 
 1. Copy the contents of the ZIP file onto the USB flash drive that contains the backup.
 2. Insert the USB flash drive into slot 1.
