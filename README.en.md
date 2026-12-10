@@ -46,7 +46,8 @@ These enhancements let you add a Sport tile with live vehicle data to the home s
 - The **minibar** can show readings from the vehicle data list or the current driving profile.
 - The toolbox enables the **oil level display**. This requires the corresponding coding in control unit **5F**.
 - You can **mirror CarPlay or Android Auto in the instrument cluster**, in the space normally used for the VW navigation map.
-
+- 
+![](IMG_9973.png)
 ![](IMG_9885.png)
 ![](IMG_9375.png)
 
