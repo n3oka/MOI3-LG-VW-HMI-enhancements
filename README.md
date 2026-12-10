@@ -85,8 +85,6 @@ Für diese drei Funktionen kannst du festlegen, dass die zuletzt gewählte Einst
 
 ## Bekannte Fehler der Beta
 
-- Bei Android Auto kann über dem gespiegelten Bild im Digital Cockpit (AID) ein freier Bereich bleiben. Bei CarPlay kann die untere Leiste im Tacho einen Teil des Bildes verdecken.
-- Wenn die Einparkhilfe (PDC) oder die Rückfahrkamera aktiv ist, wird die Spiegelung von CarPlay und Android Auto im Tacho ausgeblendet.
 - Farbeinstellungen für manche Skins funktionieren noch nicht korrekt
 - Manche Einträge des Wertekatalogs werden noch nicht korrekt ausgewertet
 
