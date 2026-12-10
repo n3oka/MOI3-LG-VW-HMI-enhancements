@@ -35,10 +35,6 @@ Den bei der Installation erstellten Ordner `Backup` ins Hauptverzeichnis des Too
 
 Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kachel anzeigen lassen oder die VW-Karte im Tacho durch das Bild von CarPlay oder Android Auto ersetzen. Die Einstellungen findest du unter **Setup → Erweiterte Einstellungen**.
 
-![](IMG_9885.png)
-![](IMG_9684.png)
-![](IMG_9375.png)
-
 ## Startbildschirm und Anzeigen
 
 - Für den **Performancemonitor** hältst du auf dem Startbildschirm eine Kachel gedrückt und wählst **Sport**. Zur Auswahl stehen die Kachelgrößen S, M, L und XL.
@@ -48,6 +44,9 @@ Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kac
 - In der **Minibar** kannst du Werte aus dem Wertekatalog oder das aktuelle Fahrprofil einblenden.
 - Die **Ölstandsanzeige** wird freigeschaltet. Voraussetzung ist die passende Codierung im Steuergerät **5F**.
 - Du kannst **CarPlay oder Android Auto im Tacho spiegeln**. Das Telefonbild erscheint anstelle der VW-Navigationskarte.
+
+![](IMG_9885.png)
+![](IMG_9375.png)
 
 ## Fahrzeugeinstellungen speichern
 
@@ -64,6 +63,8 @@ Für diese drei Funktionen kannst du festlegen, dass die zuletzt gewählte Einst
 - Die Farben der serienmäßigen Anzeigen lassen sich anpassen.
 - Für die App-Symbole stehen verschiedene Designs zur Auswahl.
 - Auf dem Display lässt sich ein Schneefalleffekt einschalten.
+
+![](IMG_9684.png)
 
 ## Kartenupdates, Daten und Diagnose
 
