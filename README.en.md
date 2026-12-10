@@ -29,6 +29,10 @@ Only for VW 5H0 035 816 x and 5H0 035 820 x infotainment systems with software v
 
 Place the `Backup` folder created during installation in the root of the toolbox USB stick. Open the toolbox from the service menu as you did during installation and select **Restore**. The toolbox restores the original files and restarts the unit.
 
+## Recovery: 
+
+**coming soon**
+
 These enhancements let you add a Sport tile with live vehicle data to the home screen or display CarPlay or Android Auto where the VW map normally appears in the instrument cluster. You’ll find the options under **Setup → Advanced settings**.
 
 ## Home screen and displays
