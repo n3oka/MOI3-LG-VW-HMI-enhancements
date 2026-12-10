@@ -27,11 +27,13 @@ Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Softwar
 
 Den bei der Installation erstellten Ordner `Backup` ins Hauptverzeichnis des Toolbox-Sticks legen. Die Toolbox wie bei der Installation über das Servicemenü starten und diesmal **Restore** wählen. Die Toolbox spielt die Originaldateien zurück und startet die Unit neu.
 
+## Recovery:
+
+**kommt bald**
+
+## Infos:
+
 Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kachel anzeigen lassen oder die VW-Karte im Tacho durch das Bild von CarPlay oder Android Auto ersetzen. Die Einstellungen findest du unter **Setup → Erweiterte Einstellungen**.
-
-## Revocery:
-
-**folgt**
 
 ## Startbildschirm und Anzeigen
 
