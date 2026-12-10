@@ -35,7 +35,7 @@ Den bei der Installation erstellten Ordner `Backup` ins Hauptverzeichnis des Too
 
 Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kachel anzeigen lassen oder die VW-Karte im Tacho durch das Bild von CarPlay oder Android Auto ersetzen. Die Einstellungen findest du unter **Setup → Erweiterte Einstellungen**.
 
-[](IMG_9375.png)
+![](IMG_9375.png)
 
 
 ## Startbildschirm und Anzeigen
