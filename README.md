@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-Nur für 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Software 1985, 1989 und 1990
+Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Software 1985, 1989 und 1990 (Golf 8)
 
 Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kachel anzeigen lassen oder die VW-Karte im Tacho durch das Bild von CarPlay oder Android Auto ersetzen. Die Einstellungen findest du unter **Setup → Erweiterte Einstellungen**.
 
