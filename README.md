@@ -47,6 +47,7 @@ Mit den HMI-Erweiterungen kannst du dir zum Beispiel Fahrzeugwerte als Sport-Kac
 - Die **Ölstandsanzeige** wird freigeschaltet. Voraussetzung ist die passende Codierung im Steuergerät **5F**.
 - Du kannst **CarPlay oder Android Auto im Tacho spiegeln**. Das Telefonbild erscheint anstelle der VW-Navigationskarte.
 
+![](IMG_9973.png)
 ![](IMG_9885.png)
 ![](IMG_9375.png)
 
