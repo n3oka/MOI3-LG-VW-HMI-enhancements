@@ -33,9 +33,9 @@ Place the `Backup` folder created during installation in the root of the toolbox
 
 **coming soon**
 
-These enhancements let you add a Sport tile with live vehicle data to the home screen or display CarPlay or Android Auto where the VW map normally appears in the instrument cluster. You’ll find the options under **Setup → Advanced settings**.
-
 ## Info:
+
+These enhancements let you add a Sport tile with live vehicle data to the home screen or display CarPlay or Android Auto where the VW map normally appears in the instrument cluster. You’ll find the options under **Setup → Advanced settings**.
 
 ## Home screen and displays
 
