@@ -37,10 +37,6 @@ Place the `Backup` folder created during installation in the root of the toolbox
 
 These enhancements let you add a Sport tile with live vehicle data to the home screen or display CarPlay or Android Auto where the VW map normally appears in the instrument cluster. You’ll find the options under **Setup → Advanced settings**.
 
-![](IMG_9885.png)
-![](IMG_9684.png)
-![](IMG_9375.png)
-
 ## Home screen and displays
 
 - To add the **performance monitor**, press and hold a home screen tile and select **Sport**. Tile sizes S, M, L and XL are available.
@@ -50,6 +46,9 @@ These enhancements let you add a Sport tile with live vehicle data to the home s
 - The **minibar** can show readings from the vehicle data list or the current driving profile.
 - The toolbox enables the **oil level display**. This requires the corresponding coding in control unit **5F**.
 - You can **mirror CarPlay or Android Auto in the instrument cluster**, in the space normally used for the VW navigation map.
+
+![](IMG_9885.png)
+![](IMG_9375.png)
 
 ## Settings the car can remember
 
@@ -66,6 +65,8 @@ You can have the car remember your last selection for each of these features the
 - Change the colours of the standard readouts.
 - Choose alternative designs for the app icons.
 - Turn on a snowfall effect on the display.
+
+![](IMG_9684.png)
 
 ## Map updates, data and diagnostics
 
