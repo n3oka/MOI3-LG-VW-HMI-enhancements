@@ -33,7 +33,7 @@ Den bei der Installation erstellten Ordner `Backup` ins Hauptverzeichnis des Too
 
 ## Recovery:
 
-${\color{green}\textbf{kommt bald*!}}$
+${\color{green}\textbf{kommt bald}}$
 
 ## Infos:
 
