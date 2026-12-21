@@ -78,6 +78,10 @@ Für diese drei Funktionen kannst du festlegen, dass die zuletzt gewählte Einst
 - Über einen USB-Ethernet-Adapter ist ein SSH-Zugang zur Unit möglich.
 - Der **Testmode** mit dem **Green Engineering Menu (GEM)** wird freigeschaltet.
 
+## Sonstiges
+
+- Begrüßungs-/Verabschiedungston (über die Einstellungen aktivierbar; wird durch „Zündung ein/aus“ ausgelöst)
+
 ## Geplant
 
 - Das Bootlogo und die 3D-Dateien austauschen.
