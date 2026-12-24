@@ -84,7 +84,10 @@ Für diese drei Funktionen kannst du festlegen, dass die zuletzt gewählte Einst
 ## Sonstiges
 
 - Begrüßungs-/Verabschiedungston (über die Einstellungen aktivierbar; wird durch „Zündung ein/aus“ ausgelöst)
-- Failsafe-System
+- Failsafe-System eingebaut (danke an Anthony für die Idee):
+     Nach drei Fehlstarts in Folge startet die Unit in einen Notbetrieb. Ohne gültigen Backup wird direk ins REM gebootet.
+     Von dort kann das Softwareupdate gestartet werden. Dafür entweder die Toolbox mit Backup einlegen oder ein Softwareupdate, das mindestens der installierten Softwareversion entspricht.
+     Auf keinen Fall eine niedrigere Version! Das kann die Unit komplett unbrauchbar machen (sollte eigentlich nicht möglich sein).
 
 ## Geplant
 
