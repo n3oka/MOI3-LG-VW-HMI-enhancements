@@ -91,7 +91,7 @@ You can have the car remember your last selection for each of these features the
 
 ## Planned features
 
-xxx I am always open to ideas.
+I'm always open to new ideas.
 
 ## Known issues in the beta
 
