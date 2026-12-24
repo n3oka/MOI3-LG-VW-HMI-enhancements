@@ -79,14 +79,16 @@ You can have the car remember your last selection for each of these features the
 - Export datasets and coding to a USB stick.
 - Connect to the unit via SSH using a USB Ethernet adapter.
 - Access **Testmode** and its **Green Engineering Menu (GEM)**.
+- Replace the boot logo and 3D files.
 
 ## Miscellaneous
 
 - Welcome/leaving sound (can be activated via settings; triggered by "ignition on/off")
+- Fail-safe system
 
 ## Planned features
 
-- Replace the boot logo and 3D files.
+xxx I am always open to ideas.
 
 ## Known issues in the beta
 
