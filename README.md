@@ -79,15 +79,16 @@ Für diese drei Funktionen kannst du festlegen, dass die zuletzt gewählte Einst
 - Datensätze und Codierungen lassen sich auf einen USB-Stick exportieren.
 - Über einen USB-Ethernet-Adapter ist ein SSH-Zugang zur Unit möglich.
 - Der **Testmode** mit dem **Green Engineering Menu (GEM)** wird freigeschaltet.
-
+- Das Bootlogo und die 3D-Dateien austauschen.
+  
 ## Sonstiges
 
 - Begrüßungs-/Verabschiedungston (über die Einstellungen aktivierbar; wird durch „Zündung ein/aus“ ausgelöst)
+- Failsafe-System
 
 ## Geplant
 
-- Das Bootlogo und die 3D-Dateien austauschen.
-- Failsafe-System
+Für Ideen bin ich immer offen
 
 ## Bekannte Fehler der Beta
 
