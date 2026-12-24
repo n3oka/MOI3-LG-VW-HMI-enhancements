@@ -8,7 +8,7 @@ Nur für VW 5H0 035 816 x und 5H0 035 820 x Infotainmentsystemen mit der Softwar
 
 ${\color{green}\textbf{Neu: Experimentell für Skoda mit der Software Version 1989.}}$
 
-${\color{green}\textbf{Danke hierfür an Pirrotto fürs Mitwirken https://github.com/Pirrotto}}$
+${\color{green}\textbf{Danke hierfür an Pirrotto fürs Mitwirken https://github.com/Pirrotto.}}$
 
 ${\color{red}\textbf{Die Installation erfolgt auf eigene Gefahr!}}$
 
