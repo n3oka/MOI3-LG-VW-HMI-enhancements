@@ -84,7 +84,10 @@ You can have the car remember your last selection for each of these features the
 ## Miscellaneous
 
 - Welcome/leaving sound (can be activated via settings; triggered by "ignition on/off")
-- Fail-safe system
+- Added a failsafe system (thanks to Anthony for the idea):
+    After three failed starts in a row, the unit boots into an emergency mode. Without a valid backup, the system boots directly into the REM.
+    From there you can start a software update. Insert either the toolbox with your backup or a software update that is at least the installed software version.
+    Never use a lower version! It can brick the unit completely (this should not actually be possible).
 
 ## Planned features
 
