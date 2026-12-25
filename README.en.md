@@ -1,4 +1,4 @@
-# Infotainment enhancements for the VW Golf 8
+# HMI enhancements for the VW Golf 8 / Caddy / Skoda with MOI3 (pre-facelift) infotainment.
 
 [Deutsch](README.md)
 
