@@ -1,4 +1,4 @@
-# HMI-Erweiterungen für den VW Golf 8
+# HMI-Erweiterungen für den VW Golf 8 / Caddy / Skoda mit MOI3 (Kein Facelift) Infotainment.
 
 [English](README.en.md)
 
